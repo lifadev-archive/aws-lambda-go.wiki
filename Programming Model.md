@@ -151,7 +151,7 @@ import (
 func handle(evt json.RawMessage, ctx *runtime.Context) (interface{}, error) {
 	log.Printf("Log stream name: %s", ctx.LogStreamName)
 	log.Printf("Log group name: %s", ctx.LogGroupName)
-	log.Printf("Request ID: %s", ctx.AwsRequestID)
+	log.Printf("Request ID: %s", ctx.AWSRequestID)
 	log.Printf("Mem. limits(MB): %d", ctx.MemoryLimitInMB)
 	// Code will execute quickly, so we add a 1 second intentional delay so you
 	// can see that in time remaining value.
