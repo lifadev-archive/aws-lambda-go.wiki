@@ -1,8 +1,8 @@
 [Welcome](Home)
 
   - [Summary](Home#summary)
-  - [Preview](Home#preview)
   - [Guide](Home#guide)
+  - [Preview](Home#preview)
   - [Support](Home#support)
 
 [Getting Started](Getting Started)

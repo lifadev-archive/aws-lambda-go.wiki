@@ -12,6 +12,15 @@ AWS Lambda lets you run code without provisioning or managing servers. For now i
 Java. This project provides Go support *without spawning a process*.
 
 [<img src="raw/master/_asset/arrow-up.png" align="right">](#top)
+## Guide
+
+> Although not required, we recommand you review [AWS Lambda Developer Guide][aws-lambda-guide] first.
+
+- [Getting Started](Getting Started) - Create and test a simple Hello World Lambda function in Go.
+- [Programming Model](Programming Model) - Understand core concepts when authoring Lambda functions in Go.
+- [Deployment Package](Deployment Package) - Learn how to build and package a Lambda function in Go.
+
+[<img src="raw/master/_asset/arrow-up.png" align="right">](#top)
 ## Preview
 
 ```sh
@@ -52,15 +61,6 @@ aws lambda invoke --function-name preview-go output.txt
 ```
 
 <kbd>![Preview](raw/master/_asset/eawsy-preview.png)</kbd>
-
-[<img src="raw/master/_asset/arrow-up.png" align="right">](#top)
-## Guide
-
-> Although not required, we recommand you review [AWS Lambda Developer Guide][aws-lambda-guide] first.
-
-- [Getting Started](Getting Started) - Create and test a simple Hello World Lambda function in Go.
-- [Programming Model](Programming Model) - Understand core concepts when authoring Lambda functions in Go.
-- [Deployment Package](Deployment Package) - Learn how to build and package a Lambda function in Go.
 
 [<img src="raw/master/_asset/arrow-up.png" align="right">](#top)
 ## Support
