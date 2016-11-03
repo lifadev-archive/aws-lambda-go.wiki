@@ -1,15 +1,14 @@
 <a id="top" name="top"></a>
 
-Welcome to **`eawsy/aws-lambda-go`** - A fast and clean way to execute [Go][golang-home] on 
-[AWS Lambda][aws-lambda-home].
+Welcome to **`eawsy/aws-lambda-go`** - A fast and clean way to execute Go on AWS Lambda.
 
 This wiki is the main source of documentation for developers working with or contributing to the project.
 
 [<img src="raw/master/_asset/arrow-up.png" align="right">](#top)
 ## Summary
 
-AWS Lambda lets you run code without provisioning or managing servers. For now it only supports Node.js, Python and 
-Java. This project provides Go support *without spawning a process*.
+[AWS Lambda][aws-lambda-home] lets you run code without provisioning or managing servers. For now it only supports 
+Node.js, Python and Java. This project provides [Go][golang-home] support *without spawning a process*.
 
 [<img src="raw/master/_asset/arrow-up.png" align="right">](#top)
 ## Guide
