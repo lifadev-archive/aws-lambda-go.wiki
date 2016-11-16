@@ -23,7 +23,7 @@ Node.js, Python and Java. This project provides [Go][golang-home] support *witho
 ## Preview
 
 ```sh
-go get -d github.com/eawsy/aws-lambda-go/...
+go get -u -d github.com/eawsy/aws-lambda-go/...
 ```
 
 ```go
@@ -47,6 +47,7 @@ func main() {}
 ```
 
 ```sh
+docker pull eawsy/aws-lambda-go
 docker run --rm -v $GOPATH:/go -v $PWD:/tmp eawsy/aws-lambda-go
 ```
 
